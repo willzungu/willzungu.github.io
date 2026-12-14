@@ -19,8 +19,8 @@
   .topline a { margin-right:18px; }
   h1 { margin:0 0 7px; font-size:clamp(2.1rem,5vw,2.7rem); line-height:1.15; font-weight:500; letter-spacing:-.035em; }
   .intro { color:var(--muted); margin:0 0 34px; }
-  .faculty-photo { display:block; width:190px; height:230px; object-fit:cover; object-position:center; margin:0 0 34px; }
-  @media(max-width:600px) { .faculty-photo { width:112px; height:140px; } }
+  .faculty-photo { display:block; width:min(440px,100%); height:auto; object-fit:contain; object-position:top center; margin:42px auto 0; }
+  @media(max-width:600px) { .faculty-photo { width:min(100%,380px); } }
   h2 { margin:0 0 19px; font-size:1.35rem; font-weight:600; }
   h3 { margin:0 0 2px; font-size:1.08rem; font-weight:600; }
   .course { padding:0 0 23px; margin:0 0 23px; border-bottom:1px solid var(--rule); }
@@ -45,8 +45,6 @@
   <main>
     <h1>Academic Work</h1>
     <p class="intro">An overview of coursework, research papers, reports and presentations completed during my Master of Science at the University of Sopron.</p>
-    <img class="faculty-photo" src="./IMG_6265.jpeg" alt="Photograph outside the Alexandre Lamfalussy Faculty of Economics">
-
     <section aria-labelledby="semester-one">
       <h2 id="semester-one">Semester 1 · 2026</h2>
 
@@ -124,6 +122,8 @@
         </div>
       </article>
     </section>
+
+    <img class="faculty-photo" src="./IMG_6265.jpeg" alt="Photograph outside the Alexandre Lamfalussy Faculty of Economics, with the faculty name above the entrance">
   </main>
 
   <footer>Will Zungu · University of Sopron</footer>
